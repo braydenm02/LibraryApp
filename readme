@@ -1,0 +1,14 @@
+Using Python and SQLite to create an application that will allow the storage,
+accesing, and creation of ebooks within a digital library. The database will
+contain:
+
+    - Library (contains all books)
+    - User Libraries:
+        - Library of current user works
+        - list of saved and read books, as well as placeholders
+    - User accounts with password authorization
+
+Users will be able to save books they are currently reading, as well as
+bookmarks. There will also be a process for users to write and publish their own
+books to the library, as well as a backend process for admin to authorize 
+publishing and removing books from active library
